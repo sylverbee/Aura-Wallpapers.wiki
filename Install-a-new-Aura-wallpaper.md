@@ -13,7 +13,7 @@ You should have:
 * a png file for the background named _nnnnn_bg.png_
 * a json file for the description of the wallpaper named _config.json_
 
-## a) Unzip files from **_Preview_** zip folder in folder \Program Files\ASUS\Aura Wallpaper Service\Preview
+## b) Unzip files from **_Preview_** zip folder in folder \Program Files\ASUS\Aura Wallpaper Service\Preview
 You should have
 * A png file for the preview of the wallpaper named **_wallpaper_preview.png_**
 * A mp4 file for the preview of animation named **_wallpaper.mp4_**

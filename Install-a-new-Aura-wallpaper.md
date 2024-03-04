@@ -1,11 +1,14 @@
 To install a new wallpaper usable by Asus Aura, follow thoses steps.
 
-# 1) Create a new folder for the wallper
+# 1) Be sure Aura Background Service is installed
+If not, use Armoury Crate to install it
+
+# 2) Create a new folder for the wallper
 In \Program Files\ASUS\Aura Wallpaper Service\Wallpaper\
 
 _Eg. \Program Files\ASUS\Aura Wallpaper Service\Wallpaper\\**_My Wallpaper_**_
 
-# 2) Download zip file for the wallpaper
+# 3) Download zip file for the wallpaper
 ## a) Unzip files from **_Wallpaper_** zip folder in the folder you created
 
 You should have:
